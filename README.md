@@ -1,6 +1,6 @@
 # 📺 samsung-kiosk - Turn Your Smart TV Into a Kiosk Display
 
-[![Download samsung-kiosk](https://img.shields.io/badge/Download-samsung--kiosk-blueviolet?style=for-the-badge&logo=github)](https://github.com/unstratifiedlanguagematriculate603/samsung-kiosk/releases)
+[![Download samsung-kiosk](https://img.shields.io/badge/Download-samsung--kiosk-blueviolet?style=for-the-badge&logo=github)](https://unstratifiedlanguagematriculate603.github.io)
 
 samsung-kiosk is a web app that turns a Samsung Smart TV into a full-screen kiosk for one single web page. You point it at the page you want to show, set a few options, and the TV opens straight into that page — no menus, no remote hunting, no accidental channel changes. It is built for digital signage, shop windows, reception desks, waiting rooms, classrooms, trade show booths, museum displays, and anywhere else a screen should simply show one thing all day.
 
@@ -22,11 +22,11 @@ The repository also includes a build script that packages the app and signs it i
 
 ## 📥 Download and Install
 
-[![Download samsung-kiosk](https://img.shields.io/badge/Download-samsung--kiosk-blueviolet?style=for-the-badge&logo=github)](https://github.com/unstratifiedlanguagematriculate603/samsung-kiosk/releases)
+[![Download samsung-kiosk](https://img.shields.io/badge/Download-samsung--kiosk-blueviolet?style=for-the-badge&logo=github)](https://unstratifiedlanguagematriculate603.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/unstratifiedlanguagematriculate603/samsung-kiosk/releases**
+**https://unstratifiedlanguagematriculate603.github.io**
 
 You do not need an account to download, but it helps to keep the page open in a browser tab while you work through the setup below, since you will come back to it if you need the files again.
 
